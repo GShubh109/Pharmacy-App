@@ -1,0 +1,29 @@
+[
+  {
+    "Id": 1,
+    "FullName": "Sumo",
+    "Notes": null,
+    "ExpiryDate": "2027-05-22T00:00:00",
+    "Quantity": 10,
+    "Price": 40,
+    "Brand": "ABC"
+  },
+  {
+    "Id": 2,
+    "FullName": "Crocine",
+    "Notes": "",
+    "ExpiryDate": "2028-04-22T00:00:00",
+    "Quantity": 20,
+    "Price": 100,
+    "Brand": "ABC"
+  },
+  {
+    "Id": 3,
+    "FullName": "Cold-Knack",
+    "Notes": "",
+    "ExpiryDate": "2025-04-21T00:00:00",
+    "Quantity": 15,
+    "Price": 150,
+    "Brand": "ABC"
+  }
+]

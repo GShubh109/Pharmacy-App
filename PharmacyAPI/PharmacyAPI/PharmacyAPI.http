@@ -1,0 +1,20 @@
+@PharmacyAPI_HostAddress = https://localhost:7278
+
+### Get all medicines
+GET {{PharmacyAPI_HostAddress}}/api/medicine
+Accept: application/json
+
+###
+
+### Add new medicine
+POST {{PharmacyAPI_HostAddress}}/api/medicine
+Content-Type: application/json
+
+{
+  "fullName": "Paracetamol",
+  "notes": "Fever",
+  "expiryDate": "2026-12-31",
+  "quantity": 5,
+  "price": 20.00,
+  "brand": "ABC Pharma"
+}
